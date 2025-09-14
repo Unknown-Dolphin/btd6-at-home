@@ -1,0 +1,61 @@
+[gd_scene load_steps=4 format=3 uid="uid://d5evyghi3jw1"]
+
+[ext_resource type="Script" uid="uid://wub4pqc0pmgu" path="res://script/level_1.gd" id="1_f72rc"]
+[ext_resource type="Texture2D" uid="uid://bne3m8nhcnudl" path="res://sprite/btd_level4.png" id="2_f72rc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rpurj"]
+size = Vector2(60.5, 39.75)
+
+[node name="level_4" type="Node2D"]
+script = ExtResource("1_f72rc")
+bloon_spawn_pos = Vector2(540, -100)
+
+[node name="Btd2Level1" type="Sprite2D" parent="."]
+texture = ExtResource("2_f72rc")
+centered = false
+
+[node name="bloon_store" type="Node2D" parent="."]
+
+[node name="e1n0e" type="Area2D" parent="."]
+position = Vector2(118, 294)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e1n0e"]
+position = Vector2(421, 150)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e0n1e" type="Area2D" parent="."]
+position = Vector2(1316, 212)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e0n1e"]
+position = Vector2(421, 150)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e-1n0ee" type="Area2D" parent="."]
+position = Vector2(1241, 615)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e-1n0ee"]
+position = Vector2(421, 150)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e0n1ee" type="Area2D" parent="."]
+position = Vector2(40, 543)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e0n1ee"]
+position = Vector2(421, 150)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="d" type="Area2D" parent="."]
+position = Vector2(-1058, -406)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="d"]
+position = Vector2(1594, 1640)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="don\'t" type="ColorRect" parent="."]
+offset_left = -2.0
+offset_top = 406.0
+offset_right = 1088.0
+offset_bottom = 539.0
+color = Color(1, 1, 1, 0)
+
+[connection signal="child_exiting_tree" from="bloon_store" to="." method="_on_bloon_store_child_exiting_tree"]

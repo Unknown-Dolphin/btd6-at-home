@@ -1,0 +1,131 @@
+[gd_scene load_steps=4 format=3 uid="uid://lx6dhu4y4yyw"]
+
+[ext_resource type="Script" uid="uid://wub4pqc0pmgu" path="res://script/level_1.gd" id="1_tw77e"]
+[ext_resource type="Texture2D" uid="uid://x2yba3sfr8n6" path="res://sprite/btd2_level1.png" id="2_rpurj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rpurj"]
+size = Vector2(83, 39.75)
+
+[node name="level_1" type="Node2D"]
+script = ExtResource("1_tw77e")
+bloon_dir = Vector2(1, 0)
+
+[node name="Btd2Level1" type="Sprite2D" parent="."]
+texture = ExtResource("2_rpurj")
+centered = false
+
+[node name="bloon_store" type="Node2D" parent="."]
+
+[node name="e0n-1e" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e0n-1e"]
+position = Vector2(1114, 463)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e-1n0ee" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e-1n0ee"]
+position = Vector2(1051, 92)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e-0_1n1e" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e-0_1n1e"]
+position = Vector2(655, 194)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e-1n0e" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e-1n0e"]
+position = Vector2(671, 974)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e0n-1ee" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e0n-1ee"]
+position = Vector2(224, 933)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e1n0eee" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e1n0eee"]
+position = Vector2(333, 569)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e0n1eee" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e0n1eee"]
+position = Vector2(1696, 672)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="d" type="Area2D" parent="."]
+position = Vector2(-85, 544)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="d"]
+position = Vector2(1696, 672)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="don\'t" type="ColorRect" parent="."]
+offset_left = -2.0
+offset_top = 406.0
+offset_right = 1088.0
+offset_bottom = 539.0
+color = Color(1, 1, 1, 0)
+
+[node name="don\'t2" type="ColorRect" parent="."]
+offset_left = 992.0
+offset_top = 151.0
+offset_right = 1098.0
+offset_bottom = 539.0
+color = Color(1, 1, 1, 0)
+
+[node name="don\'t3" type="ColorRect" parent="."]
+offset_left = 676.0
+offset_top = 151.0
+offset_right = 1098.0
+offset_bottom = 261.0
+color = Color(1, 1, 1, 0)
+
+[node name="don\'t4" type="ColorRect" parent="."]
+offset_left = 676.0
+offset_top = 151.0
+offset_right = 776.0
+offset_bottom = 718.0
+color = Color(1, 1, 1, 0)
+
+[node name="don\'t5" type="ColorRect" parent="."]
+offset_left = 630.0
+offset_top = 413.0
+offset_right = 738.0
+offset_bottom = 997.0
+color = Color(1, 1, 1, 0)
+
+[node name="don\'t6" type="ColorRect" parent="."]
+offset_left = 241.0
+offset_top = 878.0
+offset_right = 725.0
+offset_bottom = 994.0
+color = Color(1, 1, 1, 0)
+
+[node name="don\'t7" type="ColorRect" parent="."]
+offset_left = 255.0
+offset_top = 614.0
+offset_right = 370.0
+offset_bottom = 994.0
+color = Color(1, 1, 1, 0)
+
+[node name="don\'t8" type="ColorRect" parent="."]
+offset_left = 255.0
+offset_top = 614.0
+offset_right = 1671.0
+offset_bottom = 726.0
+color = Color(1, 1, 1, 0)
+
+[node name="don\'t9" type="ColorRect" parent="."]
+offset_left = 1552.0
+offset_top = 614.0
+offset_right = 1671.0
+offset_bottom = 1076.0
+color = Color(1, 1, 1, 0)
+
+[connection signal="child_exiting_tree" from="bloon_store" to="." method="_on_bloon_store_child_exiting_tree"]

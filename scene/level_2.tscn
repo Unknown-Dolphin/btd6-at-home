@@ -1,0 +1,123 @@
+[gd_scene load_steps=4 format=3 uid="uid://db4c337ywine4"]
+
+[ext_resource type="Script" uid="uid://wub4pqc0pmgu" path="res://script/level_1.gd" id="1_ootda"]
+[ext_resource type="Texture2D" uid="uid://b8peylcr32bxg" path="res://sprite/btd_level2.png" id="2_ootda"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rpurj"]
+size = Vector2(60.5, 39.75)
+
+[node name="level_2" type="Node2D"]
+script = ExtResource("1_ootda")
+bloon_spawn_pos = Vector2(852, -100)
+
+[node name="Btd2Level1" type="Sprite2D" parent="."]
+texture = ExtResource("2_ootda")
+centered = false
+
+[node name="bloon_store" type="Node2D" parent="."]
+
+[node name="e-1n0ee" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e-1n0ee"]
+position = Vector2(850, 388)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e0n-1e" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e0n-1e"]
+position = Vector2(169, 339)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e1n0e" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e1n0e"]
+position = Vector2(231, 67)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e0n1e" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e0n1e"]
+position = Vector2(558, 121)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e-1n0e" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e-1n0e"]
+position = Vector2(496, 1010)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e0n-1ee" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e0n-1ee"]
+position = Vector2(175, 971)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e1n0ee" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e1n0ee"]
+position = Vector2(237, 677)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e0n1ee" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e0n1ee"]
+position = Vector2(1754, 738)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e-1n0eee" type="Area2D" parent="."]
+position = Vector2(-67, 275)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e-1n0eee"]
+position = Vector2(1754, 738)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e0n-1eee" type="Area2D" parent="."]
+position = Vector2(-389, 226)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e0n-1eee"]
+position = Vector2(1754, 738)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e1n0eee" type="Area2D" parent="."]
+position = Vector2(-372, -346)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e1n0eee"]
+position = Vector2(1797, 406)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e0n1eeee" type="Area2D" parent="."]
+position = Vector2(-372, -346)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e0n1eeee"]
+position = Vector2(2130, 466)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e-1n0eeee" type="Area2D" parent="."]
+position = Vector2(-372, -346)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e-1n0eeee"]
+position = Vector2(2066, 738)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="e0n-1eeee" type="Area2D" parent="."]
+position = Vector2(-1058, -406)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e0n-1eeee"]
+position = Vector2(2066, 738)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="d" type="Area2D" parent="."]
+position = Vector2(-1058, -406)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="d"]
+position = Vector2(2120, 254)
+shape = SubResource("RectangleShape2D_rpurj")
+
+[node name="don\'t" type="ColorRect" parent="."]
+offset_left = -2.0
+offset_top = 406.0
+offset_right = 1088.0
+offset_bottom = 539.0
+color = Color(1, 1, 1, 0)
+
+[connection signal="child_exiting_tree" from="bloon_store" to="." method="_on_bloon_store_child_exiting_tree"]

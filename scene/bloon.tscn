@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://de1agtnrl6o35"]
+
+[ext_resource type="Script" uid="uid://bu3eill4orlwk" path="res://script/bloon.gd" id="1_a23tj"]
+[ext_resource type="Texture2D" uid="uid://dfmgwe6vdcx0o" path="res://sprite/btd_bloon.png" id="1_sp1rm"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_a23tj"]
+radius = 75.0
+height = 184.0
+
+[node name="bloon" type="Node2D"]
+script = ExtResource("1_a23tj")
+
+[node name="BtdBloon" type="Sprite2D" parent="."]
+position = Vector2(0, 17)
+texture = ExtResource("1_sp1rm")
+
+[node name="hitbox" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hitbox"]
+shape = SubResource("CapsuleShape2D_a23tj")
+
+[connection signal="area_entered" from="hitbox" to="." method="_on_hitbox_area_entered"]

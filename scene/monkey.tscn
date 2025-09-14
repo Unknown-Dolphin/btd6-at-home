@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://bb1xp4phifcey"]
+
+[ext_resource type="Texture2D" uid="uid://fr83cojd85k2" path="res://sprite/btd6_hero.png" id="1_30yjn"]
+[ext_resource type="Script" uid="uid://dndxy7el6xfio" path="res://script/monkey.gd" id="1_e5ehw"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_30yjn"]
+radius = 330.024
+
+[node name="monkey" type="Node2D"]
+script = ExtResource("1_e5ehw")
+
+[node name="monkey_sprite" type="Sprite2D" parent="."]
+position = Vector2(0, 10)
+texture = ExtResource("1_30yjn")
+
+[node name="sense" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="sense"]
+shape = SubResource("CircleShape2D_30yjn")
+
+[connection signal="area_entered" from="sense" to="." method="_on_sense_area_entered"]
